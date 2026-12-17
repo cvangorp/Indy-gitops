@@ -21,7 +21,7 @@ org_settings:
     # Read more:
     #   • https://fleetdm.com/docs/configuration/yaml-files#org-info
     ###########################################################
-    org_name: BUTv1
+    org_name: BUTv2
 
   server_settings:
     ###########################################################
